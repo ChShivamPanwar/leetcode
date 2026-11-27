@@ -91,4 +91,5 @@ leetcode problem solutions
 | [0586-customer-placing-the-largest-number-of-orders](https://github.com/ChShivamPanwar/leetcode/tree/master/0586-customer-placing-the-largest-number-of-orders) |
 | [0595-big-countries](https://github.com/ChShivamPanwar/leetcode/tree/master/0595-big-countries) |
 | [0607-sales-person](https://github.com/ChShivamPanwar/leetcode/tree/master/0607-sales-person) |
+| [1174-immediate-food-delivery-ii](https://github.com/ChShivamPanwar/leetcode/tree/master/1174-immediate-food-delivery-ii) |
 <!---LeetCode Topics End-->
