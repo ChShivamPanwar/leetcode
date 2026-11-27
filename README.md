@@ -92,4 +92,5 @@ leetcode problem solutions
 | [0595-big-countries](https://github.com/ChShivamPanwar/leetcode/tree/master/0595-big-countries) |
 | [0607-sales-person](https://github.com/ChShivamPanwar/leetcode/tree/master/0607-sales-person) |
 | [1174-immediate-food-delivery-ii](https://github.com/ChShivamPanwar/leetcode/tree/master/1174-immediate-food-delivery-ii) |
+| [1251-average-selling-price](https://github.com/ChShivamPanwar/leetcode/tree/master/1251-average-selling-price) |
 <!---LeetCode Topics End-->
